@@ -3,8 +3,8 @@ module github.com/oovz/mcp-json-reader/v3
 go 1.27.4
 
 require (
-	github.com/google/jsonschema-go v0.4.3
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/google/jsonschema-go v0.4.4
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 )
 
 require (
